@@ -11,7 +11,7 @@ cd /opt/swcdb/sbin/;
 ./swcdb_cluster start
 ```
 
-or on each server:
+or on each server individually:
 ```bash
 cd /opt/swcdb;
 mkdir -p var/log/swcdb; # re-config "swc.logging.path" for other path
