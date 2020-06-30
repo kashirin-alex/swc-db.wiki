@@ -1,1 +1,5 @@
 Welcome to the SWC-DB (Super Wide Column Database) - High Performance Scalable Database wiki!
+
+
+### ABSTRACT
+https://alex.kashirin.family/swc-DB.pdf
