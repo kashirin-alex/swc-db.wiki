@@ -3,6 +3,7 @@
 apt-get install pkgs.. # list be added soonest
 ```
 
+
 #### Building:
 ```bash
 git clone https://github.com/kashirin-alex/swc-db.git
@@ -18,6 +19,8 @@ cmake ../swc-db \
  -DCMAKE_BUILD_TYPE=Release
 ```
 
+
+#### Installing & Testing: 
 ```bash
 make -j8 install
 ```
