@@ -1,6 +1,27 @@
-
+#### Prerequisites:
 ```bash
 apt-get install pkgs.. # list be added soonest
 ```
 
+#### Building:
+```bash
+git clone https://github.com/kashirin-alex/swc-db.git
+mkdir swcdb; cd swcdb;
+```
 
+```cmake
+cmake ../swc-db \
+ -DO_LEVEL=6 -DSWC_IMPL_SOURCE=ON \
+ -DSWC_BUILTIN_FS=local,broker -DSWC_LANGUAGES=ALL \
+ -DCMAKE_SKIP_RPATH=OFF -DCMAKE_INSTALL_PREFIX=/opt/swcdb \
+ -DSWC_DOCUMENTATION=OFF \
+ -DCMAKE_BUILD_TYPE=Release
+```
+
+```bash
+make -j8 install
+```
+
+```bash
+make test
+```
