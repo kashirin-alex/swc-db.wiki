@@ -1,3 +1,6 @@
+```bash
+cd /opt/swcdb/bin/;   # if install prefix not on PATH
+```
 
 ###### Enter Help
 ```bash
