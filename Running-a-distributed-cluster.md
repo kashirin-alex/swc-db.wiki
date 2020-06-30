@@ -35,7 +35,7 @@ kill pid; # -9 for instant/ungracefull shutdown
 # the same  for swcdbRanger, swcdbManager and swcdbFsBroker in the order
 ```
 
-> by stop command with swcdb_cluster on a local/distributed cluster
+> by stop command with swcdb_cluster
 ```bash
 /opt/swcdb/sbin/swcdb_cluster stop
 ```
