@@ -1,6 +1,6 @@
 ### BUILD & INSTALL
 
-* Prerequisites 
+#### Prerequisites: 
   * [GCC c++2a+](https://gcc.gnu.org/)
   * [ASIO 1.16+](https://github.com/chriskohlhoff/asio)
   * [libtcmalloc](https://github.com/gperftools/gperftools) - optional
@@ -28,6 +28,8 @@
   * [doxygen](https://github.com/doxygen/doxygen) - optional
   * *-DO_LEVEL > 4 require static libraries*
 
+
+#### Building: 
 ```bash
 git clone https://github.com/kashirin-alex/swc-db.git
 mkdir swcdb; cd swcdb;
@@ -42,6 +44,7 @@ cmake ../swc-db \
  -DCMAKE_BUILD_TYPE=Release
 ```
 
+#### Installing & Testing: 
 ```bash
 make -j8 install
 ```
