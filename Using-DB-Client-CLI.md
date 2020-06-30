@@ -44,7 +44,7 @@ Usage Help:  'command' [options];
   dump              dump col='ID|NAME' into 'folder/path/' where [cells=(Interval Flags) AND] OutputFlags DisplayFlags;
                     -> dump col='ColName' into 'FolderName' OUTPUT_NO_* TS / VALUE;
   load              load from 'folder/path/' into col='ID|NAME' DisplayFlags;
-SWC-DB(client)>;
+SWC-DB(client)>
 ```
 
 ##### Making your first column
@@ -53,7 +53,7 @@ SWC-DB(client)> add column(name=FirstColumn);
 SWC-DB(client)> get column FirstColumn;
 cid=N name="FirstColumn" type=PLAIN revision=N compact=0 cell_versions=1 cell_ttl=0 
 blk_replication=0 blk_encoding=DEFAULT blk_size=0 blk_cells=0 cs_size=0 cs_max=0
-SWC-DB(client)>;
+SWC-DB(client)>
 ```
 
 
@@ -74,7 +74,7 @@ Statistics:
  Rgr Locate Meta:        190690ns/1(0)
  Rgr Data:               157399ns/1(0)
 
-SWC-DB(client)>;
+SWC-DB(client)>
 ```
 
 
@@ -96,5 +96,5 @@ Statistics:
  Rgr Locate Meta:        238001ns/2(1)
  Rgr Data:               124960ns/1(0)
 
-SWC-DB(client)>;
+SWC-DB(client)>
 ```
