@@ -4,4 +4,4 @@ Welcome to the SWC-DB (Super Wide Column Database) - High Performance Scalable D
 ### ABSTRACT
 https://alex.kashirin.family/swc-DB.pdf
 
-### USE SIDEBAR TO NAVIGATE TO GUIDE SECTIONS
+##### **_USE SIDEBAR TO NAVIGATE TO GUIDE SECTIONS_**
