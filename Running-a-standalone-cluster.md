@@ -30,9 +30,9 @@ cd bin;
 #### SHUTTING-DOWN
 > by sending a SIGINT
 ```bash
-ps aux | grep swcdbRanger
+ps aux | grep swcdbThriftBroker
 kill pid; # -9 for instant/ungracefull shutdown
-the same for swcdbManager, swcdbFsBroker and swcdbThriftBroker
+# the same for swcdbRanger, swcdbManager and swcdbFsBroker by the runtime order dependency
 ```
 > by stop command with swcdb_cluster
 ```bash
