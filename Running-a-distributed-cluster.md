@@ -1,6 +1,9 @@
 
 #### STARTING-UP
-configure /opt/swcdb/etc/swcdb/swc.cluster.cfg
+Edit the necessary configuration in /opt/swcdb/etc/swcdb/*.cfg
+
+and configure /opt/swcdb/etc/swcdb/swc.cluster.cfg
+
 ```bash
 cd /opt/swcdb/sbin/;
 ./swcdb_cluster --help; # for available tasks:
@@ -25,12 +28,13 @@ cd bin;
 
 
 #### SHUTTING-DOWN
-> by sending a SIGINT
+> by sending a SIGINT on each server
 ```bash
-ps aux | grep swcdbRanger
+ps aux | grep swcdbThriftBroker
 kill pid; # -9 for instant/ungracefull shutdown
-the same for swcdbManager, swcdbFsBroker and swcdbThriftBroker
+# the same  for swcdbRanger, swcdbManager and swcdbFsBroker in the order
 ```
+
 > by stop command with swcdb_cluster on a local/distributed cluster
 ```bash
 /opt/swcdb/sbin/swcdb_cluster stop
