@@ -39,6 +39,10 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
 apt-get install -y libperl-dev libffi-dev libglib2.0-dev; 
 GLIB_INCLUDE_PATH="/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include"
 ```
+###### _PAM_: (without set -DWITHOUT_PAM=ON)
+```bash
+apt-get install -y libpam-dev;
+```
 
 
 ##### Hadoop native-JVM
