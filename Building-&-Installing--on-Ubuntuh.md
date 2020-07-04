@@ -32,7 +32,7 @@ cd ../swcdb;
 
 ##### Thrift
 ```bash
-apt-get install -y libevent-dev; 
+apt-get install -y libevent-dev libthrift-c-glib-dev libthrift-dev; 
 ```
 
 ##### Hadoop native-JVM
