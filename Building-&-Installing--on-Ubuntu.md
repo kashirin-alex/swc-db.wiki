@@ -3,7 +3,11 @@
 apt- get update;
 apt-get install -y git;
 apt-get install -y cmake build-essential \
- libasio-dev;
+ libasio-dev libre2-dev \
+ libz-dev libsnappy-dev libzstd-dev \
+ libssl-dev \
+ libeditline-dev \
+ libevent-dev; 
 
 ```
 
