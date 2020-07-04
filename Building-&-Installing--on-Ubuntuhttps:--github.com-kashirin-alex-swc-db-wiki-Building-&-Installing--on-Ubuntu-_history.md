@@ -1,3 +1,10 @@
+
+#### Building:
+```bash
+git clone https://github.com/kashirin-alex/swc-db.git
+mkdir swcdb; cd swcdb;
+```
+
 #### Prerequisites:
 ```bash
 apt- get update;
@@ -8,14 +15,17 @@ apt-get install -y cmake build-essential \
  libssl-dev \
  libeditline-dev \
  libevent-dev; 
-
 ```
 
-
-#### Building:
+##### if libasio-dev under version asio-1.16
+_use latest version from https://sourceforge.net/projects/asio/_
 ```bash
-git clone https://github.com/kashirin-alex/swc-db.git
-mkdir swcdb; cd swcdb;
+mkdir ../asio; cd asio;
+wget https://sourceforge.net/projects/asio/files/asio/1.16.1%20%28Stable%29/asio-1.16.1.tar.gz/download -O asio-1.16.1.tar.gz;
+tar -xf asio-1.16.1.tar.gz;
+
+ASIO_INCLUDE_PATH="$(pwd)/asio-1.16.1/include"
+cd swcdb;
 ```
 
 ```cmake
@@ -24,6 +34,7 @@ cmake ../swc-db \
  -DSWC_BUILTIN_FS=local,broker -DSWC_LANGUAGES=ALL \
  -DCMAKE_SKIP_RPATH=OFF -DCMAKE_INSTALL_PREFIX=/opt/swcdb \
  -DSWC_DOCUMENTATION=OFF \
+ -ASIO_INCLUDE_PATH
  -DCMAKE_BUILD_TYPE=Release
 ```
 
