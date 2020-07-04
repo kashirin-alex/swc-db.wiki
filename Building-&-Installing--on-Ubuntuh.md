@@ -20,7 +20,8 @@ apt-get install -y cmake build-essential \
 _use latest version from https://sourceforge.net/projects/asio/_
 ```bash
 mkdir ../asio; cd ../asio;
-wget https://sourceforge.net/projects/asio/files/asio/1.16.1%20%28Stable%29/asio-1.16.1.tar.gz/download -O asio-1.16.1.tar.gz;
+wget https://sourceforge.net/projects/asio/files/asio/1.16.1%20%28Stable%29/asio-1.16.1.tar.gz/download \
+ -O asio-1.16.1.tar.gz;
 tar -xf asio-1.16.1.tar.gz;
 
 ASIO_INCLUDE_PATH="$(pwd)/asio-1.16.1/include"
