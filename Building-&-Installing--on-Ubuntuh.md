@@ -25,7 +25,7 @@ wget https://sourceforge.net/projects/asio/files/asio/1.16.1%20%28Stable%29/asio
 tar -xf asio-1.16.1.tar.gz;
 
 ASIO_INCLUDE_PATH="$(pwd)/asio-1.16.1/include"
-cd swcdb;
+cd ../swcdb;
 ```
 
 ```cmake
