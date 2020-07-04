@@ -55,6 +55,11 @@ apt-get install -y ; # soonest
 apt-get install -y ; # soonest
 ```
 
+##### Python
+```bash
+apt-get install -y python3-pip;
+ python3 -m pip install fabric;
+```
 
 #### Building:
 
