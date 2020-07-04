@@ -1,6 +1,10 @@
 #### Prerequisites:
 ```bash
-apt-get install pkgs.. # list be added soonest
+apt- get update;
+apt-get install -y git;
+apt-get install -y cmake build-essential \
+ libasio-dev;
+
 ```
 
 
