@@ -1,5 +1,5 @@
 
-#### Building:
+#### Get Source:
 ```bash
 git clone https://github.com/kashirin-alex/swc-db.git
 mkdir swcdb; cd swcdb;
@@ -13,8 +13,7 @@ apt-get install -y cmake build-essential \
  libasio-dev libre2-dev \
  libz-dev libsnappy-dev libzstd-dev \
  libssl-dev \
- libreadline-dev \
- libevent-dev; 
+ libreadline-dev;
 ```
 
 ##### if libasio-dev under version asio-1.16
@@ -27,6 +26,26 @@ tar -xf asio-1.16.1.tar.gz;
 ASIO_INCLUDE_PATH="$(pwd)/asio-1.16.1/include"
 cd ../swcdb;
 ```
+
+#### Prerequisites Optional
+
+##### Thrift
+```bash
+apt-get install -y libevent-dev; 
+```
+
+##### Hadoop native-JVM
+```bash
+apt-get install -y ; # soonest
+```
+
+##### Hadoop native-CPP
+```bash
+apt-get install -y ; # soonest
+```
+
+
+#### Building:
 
 ```cmake
 cmake ../swc-db \
