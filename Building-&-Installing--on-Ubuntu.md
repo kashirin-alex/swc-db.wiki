@@ -36,8 +36,10 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
 ```
 ###### _Thrift-glib_c_: (without set -DWITHOUT_THRIFT_C=ON)
 ```bash
-apt-get install -y libperl-dev libffi-dev libglib2.0-dev libgconf2-dev; 
+apt-get install -y libperl-dev libffi-dev libglib2.0-dev; 
+GLIB_INCLUDE_PATH="/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include"
 ```
+
 
 ##### Hadoop native-JVM
 ```bash
@@ -60,7 +62,7 @@ cmake ../swc-db \
  -DSWC_DOCUMENTATION=OFF \
  -DUSE_GNU_READLINE=ON \
  -DASIO_INCLUDE_PATH=${ASIO_INCLUDE_PATH} \
- -DWITHOUT_THRIFT_C=ON \ 
+ -DWITHOUT_THRIFT_C=ON -DGLIB_INCLUDE_PATH=${GLIB_INCLUDE_PATH} \ 
  -DCMAKE_BUILD_TYPE=Release
 ```
 
