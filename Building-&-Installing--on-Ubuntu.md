@@ -69,9 +69,9 @@ tar -xf hadoop-${HADOOP_VERSION}.tar.gz;
 HADOOP_INSTALL_PATH="$(pwd)/hadoop-${HADOOP_VERSION}";
 cd swcdb;
 ```
+_tests require full Java & Apache-Hadoop installation and runtime_
 
    * ###### Native(JVM) - optional
-     _tests require full Java & Apache-Hadoop installation and runtime_
      ```bash
      apt-get install -y default-jdk;
      ```
