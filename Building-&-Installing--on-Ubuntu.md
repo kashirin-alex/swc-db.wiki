@@ -33,14 +33,16 @@ cd ../swcdb;
 
 #### Prerequisites Optional
 
+##### Memory Allocator
+   * _default (Compiler's)_
+   * _TCMALLOC_
+     ```bash
+     apt-get install -y libgoogle-perftools-dev; 
+     ```
+
 ##### Thrift
 ```bash
 apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift-dev; 
-```
-
-##### google-perftools (TCMALLOC)
-```bash
-apt-get install -y libgoogle-perftools-dev; 
 ```
 
 ###### _Thrift-glib_c_: (without set -DWITHOUT_THRIFT_C=ON)
