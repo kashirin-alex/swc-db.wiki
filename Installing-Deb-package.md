@@ -5,6 +5,11 @@ apt-get update;
 apt-get install -y libtcmalloc-minimal4 libre2-5 libsnappy1v5 libthrift-0.13.0;
 
 ```
+##### For swcdb_cluster
+```bash
+python3 -m pip install fabric;
+
+```
 
 ***
 
