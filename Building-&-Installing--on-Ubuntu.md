@@ -1,7 +1,7 @@
 
 #### Get the SWC-DB source:
 ```bash
-apt- get update;
+apt-get update;
 apt-get install -y git;
 
 git clone https://github.com/kashirin-alex/swc-db.git
