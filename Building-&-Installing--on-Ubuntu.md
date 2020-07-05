@@ -138,7 +138,7 @@ _The 'doc' target will generate an Archive **"swc-db-doc.tar.xz"** in the root b
 
 ***
 
-#### Building State
+#### Building States:
 
  * Ubuntu 20.04 LTS (Focal Fossa) - **Building**
 
