@@ -57,15 +57,26 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
        ```
 
 
-##### Hadoop native-JVM
+##### Hadoop    
+_download the desired version from [Apache-Hadoop releases](https://hadoop.apache.org/releases.html)
+or if already installed enough HADOOP_HOME ENV is set or define HADOOP_INSTALL_PATH=_
 ```bash
-apt-get install -y ; # soonest
+cd ..;
+HADOOP_VERSION="3.2.1"
+wget https://archive.apache.org/dist/hadoop/common/hadoop-${HADOOP_VERSION}/hadoop-${HADOOP_VERSION}.tar.gz
+tar -xf hadoop-${HADOOP_VERSION}.tar.gz;
+HADOOP_INSTALL_PATH="$(pwd)/hadoop-${HADOOP_VERSION}";
+cd swcdb;
 ```
 
-##### Hadoop native-CPP
-```bash
-apt-get install -y ; # soonest
-```
+   * ###### Native(JVM)
+     ```bash
+     apt-get install -y default-jdk;
+     ```
+
+   * ###### Native(C++)
+     _depends on state of [libhdfscpp](https://github.com/apache/hadoop/tree/trunk/hadoop-hdfs-project/hadoop-hdfs-native-client/src/main/native/libhdfspp)
+
 
 ##### Python (Thrift Client & swcdb_cluster)
 ```bash
@@ -87,6 +98,7 @@ cmake ../swc-db \
  -DASIO_INCLUDE_PATH=${ASIO_INCLUDE_PATH} \
  -DWITHOUT_THRIFT_C=OFF -DGLIB_INCLUDE_PATH=${GLIB_INCLUDE_PATH} \
  -DWITHOUT_PAM=OFF \
+ -DHADOOP_INSTALL_PATH=${HADOOP_INSTALL_PATH} \
  -DCMAKE_BUILD_TYPE=Release
 ```
 
