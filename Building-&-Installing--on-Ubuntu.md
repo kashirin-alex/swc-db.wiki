@@ -144,3 +144,11 @@ _The 'doc' target will generate an Archive **"swc-db-doc.tar.xz"** in the root b
  * Ubuntu 20.04 LTS (Focal Fossa) - **Building**
 
 ***
+
+#### Runnnig:
+
+ * [Running a standalone cluster](https://github.com/kashirin-alex/swc-db/wiki/Running-a-standalone-cluster)
+ * [Running a distributed cluster](https://github.com/kashirin-alex/swc-db/wiki/Running-a-distributed-cluster)
+
+***
+
