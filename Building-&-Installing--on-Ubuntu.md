@@ -136,11 +136,19 @@ make -j8;
 ```bash
 make install;
 
+mkdir -p /opt/swcdb/var/log/swcdb; # re-config "swc.logging.path" for other path
+```
+
+
+_Test needs **swcdb_cluster** with password-less ssh authentication_
+```bash
+cd /root/.ssh/; 
+ssh-keygen -t rsa;
+cat /root/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys;
+ssh-keyscan -t rsa localhost,ip6-localhost,localhost.localdomain,::1,::,127.0.0.1 >> ~/.ssh/known_hosts;
 ```
 
 ```bash
-mkdir -p /opt/swcdb/var/log/swcdb; # re-config "swc.logging.path" for other path
-
 make test;
 
 ```
