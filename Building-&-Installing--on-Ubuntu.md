@@ -98,5 +98,8 @@ make -j8 install
 ```
 
 ```bash
-make test
+cd /opt/swcdb; # re-config "swc.logging.path" for other path
+mkdir -p var/log/swcdb;
+
+make test;
 ```
