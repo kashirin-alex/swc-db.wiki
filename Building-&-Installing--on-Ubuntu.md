@@ -8,6 +8,8 @@ git clone https://github.com/kashirin-alex/swc-db.git;
 mkdir swcdb; cd swcdb;
 ```
 
+***
+
 #### Prerequisites:
 ```bash
 apt-get install -y cmake build-essential \
@@ -62,6 +64,8 @@ apt-get install -y python3-pip;
 python3 -m pip install fabric;
 ```
 
+***
+
 #### Building:
 
 ```cmake
@@ -77,6 +81,8 @@ cmake ../swc-db \
  -DCMAKE_BUILD_TYPE=Release
 ```
 
+
+***
 
 #### Installing & Testing: 
 ```bash
