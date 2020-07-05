@@ -1,14 +1,15 @@
 
-#### Get Source:
+#### Get the SWC-DB source:
 ```bash
+apt- get update;
+apt-get install -y git;
+
 git clone https://github.com/kashirin-alex/swc-db.git
 mkdir swcdb; cd swcdb;
 ```
 
 #### Prerequisites:
 ```bash
-apt- get update;
-apt-get install -y git;
 apt-get install -y cmake build-essential \
  libasio-dev libre2-dev \
  libz-dev libsnappy-dev libzstd-dev \
