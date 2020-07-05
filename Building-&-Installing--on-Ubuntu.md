@@ -38,9 +38,9 @@ cd ../swcdb;
 apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift-dev; 
 ```
 
-##### TCMALLOC
+##### google-perftools (TCMALLOC)
 ```bash
-apt-get install -y libtcmalloc-minimal4; 
+apt-get install -y libgoogle-perftools-dev; 
 ```
 
 ###### _Thrift-glib_c_: (without set -DWITHOUT_THRIFT_C=ON)
