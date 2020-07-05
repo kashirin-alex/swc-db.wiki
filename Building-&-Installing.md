@@ -50,8 +50,7 @@ make -j8 install
 ```
 
 ```bash
-cd /opt/swcdb; # re-config "swc.logging.path" for other path
-mkdir -p var/log/swcdb;
+mkdir -p /opt/swcdb/var/log/swcdb; # re-config "swc.logging.path" for other path
 
 make test
 ```
