@@ -60,7 +60,7 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
 
 ##### Hadoop    
 _download the desired version from [Apache-Hadoop releases](https://hadoop.apache.org/releases.html)
-or if already installed enough HADOOP_HOME ENV is set or define HADOOP_INSTALL_PATH=_
+or if there is already an installed Hadoop on the system enough HADOOP_HOME is set in Environment or define cmake with HADOOP_INSTALL_PATH=_
 ```bash
 cd ..;
 HADOOP_VERSION="3.2.1"
@@ -75,7 +75,7 @@ cd swcdb;
      ```bash
      apt-get install -y default-jdk;
      ```
-     _Version rather than JAVA_HOME apply `-DJAVA_INSTALL_PATH=$(find /usr/lib/jvm -name jni.h | sed s"/\/include\/jni.h//"g);`_
+     _Version rather than JAVA_HOME apply cmake with `-DJAVA_INSTALL_PATH=$(find /usr/lib/jvm -name jni.h | sed s"/\/include\/jni.h//"g);`_
 
    * ###### Native(C++)
      _depends on state of [libhdfscpp](https://github.com/apache/hadoop/tree/trunk/hadoop-hdfs-project/hadoop-hdfs-native-client/src/main/native/libhdfspp)_
@@ -101,7 +101,6 @@ cmake ../swc-db \
  -DASIO_INCLUDE_PATH=${ASIO_INCLUDE_PATH} \
  -DWITHOUT_THRIFT_C=OFF -DGLIB_INCLUDE_PATH=${GLIB_INCLUDE_PATH} \
  -DWITHOUT_PAM=OFF \
- -DJAVA_INSTALL_PATH=${JAVA_INSTALL_PATH} \
  -DHADOOP_INSTALL_PATH=${HADOOP_INSTALL_PATH} \
  -DCMAKE_BUILD_TYPE=Release
 ```
