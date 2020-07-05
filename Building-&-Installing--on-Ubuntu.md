@@ -47,12 +47,12 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
 ```
    * ###### _Thrift-Compiler: [download & install](https://thrift.apache.org/download) to generate new Thrift Files_
 
-   * ###### _Thrift-glib_c_: (without set -DWITHOUT_THRIFT_C=ON)
+   * ###### _Thrift-glib_c_: (without define to cmake-DWITHOUT_THRIFT_C=ON)
      ```bash
      apt-get install -y libperl-dev libffi-dev libglib2.0-dev; 
      GLIB_INCLUDE_PATH="$(pkg-config --cflags glib-2.0 | tr ' ' ';' | sed 's/-I//g' )"
      ```
-     * ###### _PAM_: (without set -DWITHOUT_PAM=ON)
+     * ###### _PAM_: (without define to cmake -DWITHOUT_PAM=ON)
        ```bash
        apt-get install -y libpam-dev;
        ```
@@ -94,14 +94,13 @@ python3 -m pip install fabric;
 ```cmake
 cmake ../swc-db \
  -DO_LEVEL=6 -DSWC_IMPL_SOURCE=ON \
- -DSWC_BUILTIN_FS="" -DSWC_LANGUAGES=ALL \
- -DCMAKE_SKIP_RPATH=OFF -DCMAKE_INSTALL_PREFIX=/opt/swcdb \
- -DSWC_DOCUMENTATION=OFF \
  -DUSE_GNU_READLINE=ON \
  -DASIO_INCLUDE_PATH=${ASIO_INCLUDE_PATH} \
  -DWITHOUT_THRIFT_C=OFF -DGLIB_INCLUDE_PATH=${GLIB_INCLUDE_PATH} \
  -DWITHOUT_PAM=OFF \
  -DHADOOP_INSTALL_PATH=${HADOOP_INSTALL_PATH} \
+ -DSWC_DOCUMENTATION=OFF \
+ -DCMAKE_SKIP_RPATH=OFF -DCMAKE_INSTALL_PREFIX=/opt/swcdb \
  -DCMAKE_BUILD_TYPE=Release
 ```
 
