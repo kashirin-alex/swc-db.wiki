@@ -128,8 +128,18 @@ mkdir -p /opt/swcdb/var/log/swcdb; # re-config "swc.logging.path" for other path
 make test;
 ```
 
+***
+
 #### Generating Documentation: 
 ```bash
 make doc
 ```
 _The 'doc' target will generate an Archive **"swc-db-doc.tar.xz"** in the root build directory with Doxygen & Thrift-Compiler source documentations._
+
+***
+
+#### Building State
+
+ * Ubuntu 20.04 LTS (Focal Fossa) - **Building**
+
+***
