@@ -69,13 +69,13 @@ HADOOP_INSTALL_PATH="$(pwd)/hadoop-${HADOOP_VERSION}";
 cd swcdb;
 ```
 
-   * ###### Native(JVM)
+   * ###### Native(JVM) - optional
      ```bash
      apt-get install -y default-jdk;
      ```
 
    * ###### Native(C++)
-     _depends on state of [libhdfscpp](https://github.com/apache/hadoop/tree/trunk/hadoop-hdfs-project/hadoop-hdfs-native-client/src/main/native/libhdfspp)
+     _depends on state of [libhdfscpp](https://github.com/apache/hadoop/tree/trunk/hadoop-hdfs-project/hadoop-hdfs-native-client/src/main/native/libhdfspp)_
 
 
 ##### Python (Thrift Client & swcdb_cluster)
