@@ -12,6 +12,15 @@ python3 -m pip install fabric;
 
 ```
 
+_*swcdb_cluster* requires password-less ssh authentication_
+```bash
+cd /root/.ssh/; 
+ssh-keygen -t rsa;
+cat /root/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys;
+ssh-keyscan -t rsa localhost,ip6-localhost,localhost.localdomain,::1,::,127.0.0.1 >> ~/.ssh/known_hosts;
+```
+
+
 ***
 
 #### Getting the SWC-DB package:
