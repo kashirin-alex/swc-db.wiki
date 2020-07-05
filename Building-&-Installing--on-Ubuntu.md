@@ -4,6 +4,9 @@
 apt-get update;
 apt-get install -y git;
 
+```
+
+```bash
 mkdir builds; cd builds; # path for builds
 git clone https://github.com/kashirin-alex/swc-db.git;
 mkdir swcdb; 
