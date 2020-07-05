@@ -8,6 +8,7 @@ apt-get install -y libtcmalloc-minimal4 libre2-5 libsnappy1v5 libthrift-0.13.0;
 ***
 
 #### Getting the SWC-DB package:
+_installation path defaults to **"/opt/swcdb"**_
 ```bash
 wget https://github.com/kashirin-alex/swc-db/RELEASE;
 dpkg -i swcdb_0.0.1-0.3.0.debug_amd64.deb;
