@@ -25,7 +25,7 @@ ssh-keyscan -t rsa localhost,ip6-localhost,localhost.localdomain,::1,::,127.0.0.
 #### Getting the SWC-DB package:
 _installation path defaults to **"/opt/swcdb"**_
 ```bash
-wget https://github.com/kashirin-alex/swc-db/releases/download/untagged-455abed9cb6729803428/swcdb_0.0.1-0.3.0.debug_amd64.deb
+wget https://github.com/kashirin-alex/swc-db/releases/download/v0.3.0/swcdb_0.0.1-0.3.0.debug_amd64.deb;
 dpkg -i swcdb_0.0.1-0.3.0.debug_amd64.deb;
 
 ```
