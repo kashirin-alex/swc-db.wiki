@@ -38,7 +38,7 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
 ###### _Thrift-glib_c_: (without set -DWITHOUT_THRIFT_C=ON)
 ```bash
 apt-get install -y libperl-dev libffi-dev libglib2.0-dev; 
-GLIB_INCLUDE_PATH="/usr/include/glib-2.0;/usr/lib/x86_64-linux-gnu/glib-2.0/include"
+GLIB_INCLUDE_PATH="$(pkg-config  --cflags glib-2.0 | tr ' ' ';')"
 ```
 ###### _PAM_: (without set -DWITHOUT_PAM=ON)
 ```bash
