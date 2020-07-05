@@ -126,4 +126,4 @@ make test;
 ```bash
 make doc
 ```
-_The 'doc' target will generate an Archive **"swc-db-doc.tar.xz"** in the root build directory with Doxigen & Thrift-Compiler source documentations._
+_The 'doc' target will generate an Archive **"swc-db-doc.tar.xz"** in the root build directory with Doxygen & Thrift-Compiler source documentations._
