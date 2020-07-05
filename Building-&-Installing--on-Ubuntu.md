@@ -98,7 +98,7 @@ _tests require full Java & Apache-Hadoop installation and runtime_
 ##### Python (Thrift Client & swcdb_cluster)
 ```bash
 apt-get install -y python3-pip;
-python3 -m pip install fabric;
+python3 -m pip install thrift fabric;
 
 ```
 
