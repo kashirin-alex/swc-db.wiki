@@ -1,0 +1,25 @@
+
+#### Prerequisites:
+```bash
+apt-get install -y libtcmalloc-minimal4 libre2-5 libsnappy1v5 libthrift-0.13.0;
+
+```
+
+***
+
+#### Getting the SWC-DB package:
+```bash
+wget https://github.com/kashirin-alex/swc-db/RELEASE;
+dpkg -i swcdb_0.0.1-0.3.0.debug_amd64.deb;
+
+```
+
+***
+
+#### Running:
+
+ * [Running a standalone cluster](https://github.com/kashirin-alex/swc-db/wiki/Running-a-standalone-cluster)
+ * [Running a distributed cluster](https://github.com/kashirin-alex/swc-db/wiki/Running-a-distributed-cluster)
+
+***
+
