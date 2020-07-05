@@ -89,7 +89,7 @@ python3 -m pip install fabric;
 
 ***
 
-#### Building:
+#### Configuring & Building:
 
 ```cmake
 cmake ../swc-db \
@@ -101,7 +101,11 @@ cmake ../swc-db \
  -DHADOOP_INSTALL_PATH=${HADOOP_INSTALL_PATH} \
  -DSWC_DOCUMENTATION=OFF \
  -DCMAKE_SKIP_RPATH=OFF -DCMAKE_INSTALL_PREFIX=/opt/swcdb \
- -DCMAKE_BUILD_TYPE=Release
+ -DCMAKE_BUILD_TYPE=Release;
+```
+
+```bash
+make -j8 install
 ```
 
 
@@ -109,7 +113,7 @@ cmake ../swc-db \
 
 #### Installing & Testing: 
 ```bash
-make -j8 install
+make install
 ```
 
 ```bash
@@ -117,3 +121,9 @@ mkdir -p /opt/swcdb/var/log/swcdb; # re-config "swc.logging.path" for other path
 
 make test;
 ```
+
+#### Generating Documentation: 
+```bash
+make doc
+```
+_The 'doc' target will generate an Archive **"swc-db-doc.tar.xz"** in the root build directory with Doxigen & Thrift-Compiler source documentations._
