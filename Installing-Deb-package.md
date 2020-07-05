@@ -12,7 +12,7 @@ python3 -m pip install fabric;
 
 ```
 
-_*swcdb_cluster* requires password-less ssh authentication_
+_**swcdb_cluster** requires password-less ssh authentication_
 ```bash
 cd /root/.ssh/; 
 ssh-keygen -t rsa;
