@@ -112,7 +112,7 @@ cmake ../swc-db \
 ```
 
 ```bash
-make -j8 install
+make -j8;
 ```
 
 
