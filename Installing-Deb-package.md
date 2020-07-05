@@ -31,7 +31,7 @@ dpkg -i swcdb_0.0.1-0.3.0.debug_amd64.deb;
 ```
 
 ```bash
-python3 -m pip install /opt/swcdb/lib/py/swcdb-0.3.0.tar.gz;
+python3 -m pip install thrift /opt/swcdb/lib/py/swcdb-0.3.0.tar.gz;
 
 ```
 ***
