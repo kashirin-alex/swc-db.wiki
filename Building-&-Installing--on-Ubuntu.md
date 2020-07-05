@@ -87,6 +87,12 @@ apt-get install -y python3-pip;
 python3 -m pip install fabric;
 ```
 
+##### Documentations
+_Thrift-Documentations require as well [Thrift-Compiler](https://github.com/kashirin-alex/swc-db/wiki/Building-&-Installing--on-Ubuntu#thrift-compiler-download--install-to-generate-new-thrift-files)._
+```bash
+apt-get install -y doxygen;
+```
+_apply cmake with `-DSWC_DOCUMENTATION=ON`_
 ***
 
 #### Configuring & Building:
