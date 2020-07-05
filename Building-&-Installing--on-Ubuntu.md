@@ -71,9 +71,11 @@ cd swcdb;
 ```
 
    * ###### Native(JVM) - optional
+     _tests require full Java & Apache-Hadoop installation and runtime_
      ```bash
      apt-get install -y default-jdk;
      ```
+     _Version rather than JAVA_HOME apply `-DJAVA_INSTALL_PATH=$(find /usr/lib/jvm -name jni.h | sed s"/\/include\/jni.h//"g);`_
 
    * ###### Native(C++)
      _depends on state of [libhdfscpp](https://github.com/apache/hadoop/tree/trunk/hadoop-hdfs-project/hadoop-hdfs-native-client/src/main/native/libhdfspp)_
@@ -99,6 +101,7 @@ cmake ../swc-db \
  -DASIO_INCLUDE_PATH=${ASIO_INCLUDE_PATH} \
  -DWITHOUT_THRIFT_C=OFF -DGLIB_INCLUDE_PATH=${GLIB_INCLUDE_PATH} \
  -DWITHOUT_PAM=OFF \
+ -DJAVA_INSTALL_PATH=${JAVA_INSTALL_PATH} \
  -DHADOOP_INSTALL_PATH=${HADOOP_INSTALL_PATH} \
  -DCMAKE_BUILD_TYPE=Release
 ```
