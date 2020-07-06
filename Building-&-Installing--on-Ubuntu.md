@@ -60,9 +60,13 @@ apt-get install -y libboost-math-dev libevent-dev libthrift-c-glib-dev libthrift
    * ###### _Thrift-glib_c_: (without define to cmake-DWITHOUT_THRIFT_C=ON)
      ```bash
      apt-get install -y libperl-dev libffi-dev libglib2.0-dev; 
+
+     ```
+     ```bash
      GLIB_INCLUDE_PATH="$(pkg-config --cflags glib-2.0 | tr ' ' ';' | sed 's/-I//g' )";
 
      ```
+
      * ###### _PAM_: (without define to cmake -DWITHOUT_PAM=ON)
        ```bash
        apt-get install -y libpam-dev;
@@ -98,6 +102,9 @@ _tests require full Java & Apache-Hadoop installation and runtime_
 ##### Python (Thrift Client & swcdb_cluster)
 ```bash
 apt-get install -y python3-pip;
+
+```
+```bash
 python3 -m pip install thrift fabric;
 
 ```
@@ -139,13 +146,14 @@ make -j8;
 ```bash
 make install;
 
-mkdir -p /opt/swcdb/var/log/swcdb; # re-config "swc.logging.path" for other path
 ```
 
 
 _Test needs **swcdb_cluster** with password-less ssh authentication_
 ```bash
 ssh-keygen -t rsa;
+```
+```bash
 cat /root/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys;
 ssh-keyscan -t rsa localhost,ip6-localhost,localhost.localdomain,::1,::,127.0.0.1 >> ~/.ssh/known_hosts;
 ```
